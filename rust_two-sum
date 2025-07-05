@@ -1,0 +1,25 @@
+impl Solution {
+    pub fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
+        for i in 0..nums.len() {
+            for j in i + 1..nums.len() {
+                if nums[i] + nums[j] == target {
+                    return vec![i as i32, j as i32];
+                }
+            }
+        }
+        vec![]
+    }
+}
+
+//`pub fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32>`
+//	This line I am creating a function called two_sums that looks at two numbers in 32 bit format. nums is a vector of 32-bit integers. The nums are put into a vector list using Vec. The target number is assigned to a 32 bit format. i32 ensures that both negative and positive numbers can be used, although the prompt only asks for positive numbers which makes u32 an acceptable option. The -> portion allows the code to output which indices match to equal the target. 
+//`for i in 0..nums.len()`
+//	Here I am looping through the index in the list with .len() counting how many items are in the list and which will be called for the target.
+//`	for j in i + 1..nums.len()`
+//	This part of the code is going through a second inner loop to find a second index while preventing reusing the same number with i + 1. The .len() sets the limit of the loop, and j is just the loop variable.
+//`if nums[i] + nums[j] == target`
+//	This will add the correct numbers, found through the indexes of assigned i and j, to equal the target number,
+//`return vec![i as i32, j as i32];`
+//	This will return a vector list which found each number for indexes i and j
+//`vec![]`
+//	This creates an empty vector of i32. This acts as a fallback if no pair adds up to the target.
