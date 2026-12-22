@@ -1,3 +1,5 @@
+Consolidation of some workflows, code, and commands.
+
 ## 🔵 Defensive Security — Incident Response (IR)
 
 **Preparation → Detection → Analysis → Containment → Eradication → Recovery → Lessons learned**
