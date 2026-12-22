@@ -1,6 +1,6 @@
+
+### Endpoint inventory and monitoring  
 ```
-### Linux — endpoint inventory and monitoring  
-  
 uname -a  
 cat /etc/os-release  
 hostnamectl  
@@ -20,9 +20,9 @@ systemctl status ssh
 sudo lsof -i -P -n  
 sudo ss -tulpn  
 ss -tan  
-  
-### Linux — identities and permissions  
-  
+```
+### Identities and permissions  
+```
 whoami  
 id  
 groups  
@@ -36,9 +36,9 @@ ls -la .
 stat sample.bin  
 namei -l sample.bin  
 getfacl sample.bin  
-  
-### Linux — logs and auditing
-  
+```
+### Logs and auditing
+```
 journalctl -b -p warning  
 journalctl --since today  
 journalctl -u ssh --since today  
@@ -51,9 +51,9 @@ sudo auditctl -s
 sudo auditctl -l  
 sudo aureport --summary  
 sudo ausearch -m USER_LOGIN -ts today  
-  
-### Linux — hardening and configuration review  
-  
+```
+### Hardening and configuration review  
+```
 sudo ufw status verbose  
 sudo nft list ruleset  
 sudo iptables -S  
@@ -68,5 +68,42 @@ findmnt
 lsmod  
 apt list --upgradable  
 dnf check-update  
-
+```
+### File integrity and metadata  
+```
+file sample.bin  
+stat sample.bin  
+sha256sum sample.bin  
+sha512sum sample.bin  
+sha256sum -c checksums.txt  
+b2sum sample.bin  
+```
+### Binary and file inspection (install tools if missing)  
+```
+xxd -l 128 sample.bin  
+hexdump -C -n 128 sample.bin  
+strings -n 8 sample.bin | head -50  
+exiftool sample.jpg  
+readelf -h sample.elf  
+readelf -S sample.elf  
+objdump -f sample.elf  
+objdump -h sample.elf  
+yara --version  
+yara local-rules.yar sample.bin  
+clamscan sample.bin  
+```
+### Offline packet analysis  
+```
+tcpdump -D  
+tcpdump -nn -r lab.pcap  
+tshark -r lab.pcap  
+tshark -r lab.pcap -Y dns  
+tshark -r lab.pcap -Y tls  
+tshark -r lab.pcap -Y tcp  
+tshark -r lab.pcap -Y icmp  
+tshark -r lab.pcap -q -z io,phs  
+tshark -r lab.pcap -q -z conv,tcp  
+capinfos lab.pcap  
+zeek -r lab.pcap  
+suricata -r lab.pcap -l ./lab-alerts  
 ```
