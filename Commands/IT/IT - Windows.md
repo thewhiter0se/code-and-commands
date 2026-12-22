@@ -27,3 +27,18 @@ net accounts /uniquepw:10           Set password history length
 net help user                       Show NET USER documentation
 net help accounts                   Show NET ACCOUNTS documentation
 ```
+## User accounts and groups (PowerShell)
+```
+Get-LocalUser
+Get-LocalUser -Name LabUser | Format-List *
+Get-LocalGroup
+Get-LocalGroupMember -Group LabGroup
+$Password = Read-Host "Enter password" -AsSecureString
+New-LocalUser -Name LabUser -Password $Password
+Set-LocalUser -Name LabUser -Password $Password
+Disable-LocalUser -Name LabUser
+Enable-LocalUser -Name LabUser
+New-LocalGroup -Name LabGroup
+Add-LocalGroupMember -Group LabGroup -Member LabUser
+Remove-LocalGroupMember -Group LabGroup -Member LabUser
+```
