@@ -36,6 +36,7 @@ chmod 644 lab/copy.txt
 umask
 du -sh lab/
 ```
+Read = 4, Write = 2, Execute = 1
 ## IP and network troubleshooting
 ```
 ip addr
