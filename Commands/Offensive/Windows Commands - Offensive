@@ -1,1 +1,22 @@
-
+## HTTP — Web requests
+```
+curl.exe --version
+curl.exe -I http://127.0.0.1:8000/
+curl.exe -i http://127.0.0.1:8000/
+curl.exe --max-time 5 http://127.0.0.1:8000/
+```
+## DNS Query
+```
+Resolve-DnsName example.com -Type A
+Resolve-DnsName example.com -Type AAAA
+Resolve-DnsName example.com -Type MX
+Resolve-DnsName example.com -Type NS
+Resolve-DnsName example.com -Type TXT
+nslookup example.com
+```
+## Local lab setup
+```
+py -m http.server 8000 --bind 127.0.0.1 --directory .\lab-public
+Get-NetTCPConnection -State Listen
+py -m json.tool sample.json
+```
