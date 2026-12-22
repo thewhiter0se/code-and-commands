@@ -1,3 +1,4 @@
+```
 ### Linux — endpoint inventory and monitoring  
   
 uname -a  
@@ -50,3 +51,4 @@ sudo auditctl -s
 sudo auditctl -l  
 sudo aureport --summary  
 sudo ausearch -m USER_LOGIN -ts today  
+```
