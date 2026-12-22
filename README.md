@@ -1,58 +1,54 @@
-**Github Commands**  
-```
-git credential-manager reject https://github.com  
-  Resets login information.  
-  
-git clone `<repository-url>`
-  Downloads entire repository, saves as a local folder.
+## 🔵 Defensive Security — Incident Response (IR)
 
-git pull
-  Updates repository.
+**Preparation → Detection → Analysis → Containment → Eradication → Recovery → Lessons learned**
 
-git branch -M `<new-branch-name>`
-  Renames current branch.
-  
-git branch -M `<old-name>` `<new-name>`
-  Renames any branch.
+| Stage | Objective |
+| --- | --- |
+| Preparation | Establish readiness, roles, tools, and response procedures. |
+| Detection | Recognize possible security incidents. |
+| Analysis | Confirm the incident and determine its scope and impact. |
+| Containment | Limit damage and prevent further spread. |
+| Eradication | Remove the cause of the incident. |
+| Recovery | Restore trusted operations and verify system health. |
+| Lessons learned | Review the incident and improve future responses. |
 
-git checkout `<branch-name>`  
-  Switches to another branch.  
+### 🔵 PICERL
 
-git checkout -b `<new-branch-name>`  
-  Creates new branch
+**Preparation → Identification → Containment → Eradication → Recovery → Lessons Learned**
 
-git checkout -- `<filename>`
-  This restores file to last commit.  
+| Stage | Objective |
+| --- | --- |
+| Preparation | Establish readiness, roles, tools, and response procedures. |
+| Identification | Detect, investigate, and confirm a security incident. |
+| Containment | Limit damage and prevent further spread. |
+| Eradication | Remove the cause of the incident. |
+| Recovery | Restore trusted operations and verify system health. |
+| Lessons Learned | Review the incident and improve future responses. |
 
-git init
-  Initializes new github repository in current directory. creates hidden .git folder  
+Identification combines Detection and Analysis from the other incident response workflow.
 
-git status
-  Shows which files are staged, modified, and untracked.  
+## 🔴 Offensive Security — Penetration Testing
 
-git add .
-  Adds changes. "." means everything in current parent and child folders (directory/subdirectory).  
+**Planning & Reconnaissance → Scanning & Enumeration → Exploitation → Post-Exploitation → Reporting**
 
-git commit -M `<commit-name>`
-git commit -allow-empty -M `<commit-name>`
-  Adds commit to repository  
+| Stage | Objective |
+| --- | --- |
+| Planning & Reconnaissance | Establish authorized scope, objectives, and engagement boundaries. |
+| Scanning & Enumeration | Identify relevant assets and assess their exposure. |
+| Exploitation | Validate the severity of a reported weakness within the agreed scope. |
+| Post-Exploitation | Evaluate and document the potential security impact. |
+| Reporting | Communicate findings, risk, and recommended remediation. |
 
-git log
-  Shows history of commits  
+## 🟡 IT and Networking — Troubleshooting Methodology
 
-git push origin `<branch-name>`
-  Sends commit to remote "origin". This can be a different name.  
-  
-git push -f origin `<branch-name>`
-  The "-f" option replaces the remote history. This will delete previous commits.  
+**Identify → Theorize → Test → Plan → Implement → Verify → Document**
 
-git push -u origin `<branch-name>`  
-
-git remote -v
-  Shows names and URLS of remotes  
-
-git remote add origin `<https://github-repository>`  
-
-rm -rf .git
-```
-A "remote" is the online version of a project, origin is a default nickname given by Git.
+| Stage | Objective |
+| --- | --- |
+| Identify the problem | Gather symptoms and establish which systems are affected. |
+| Establish a theory of probable cause | Form a hypothesis about the underlying issue. |
+| Test the theory | Confirm or rule out the proposed cause. |
+| Establish a plan of action | Select a correction and assess potential consequences. |
+| Implement the solution | Apply the approved correction or escalate. |
+| Verify functionality | Confirm normal operation and prevent recurrence where possible. |
+| Document findings | Record the cause, actions, results, and lessons learned. |
