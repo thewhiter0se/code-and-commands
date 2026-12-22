@@ -51,4 +51,22 @@ sudo auditctl -s
 sudo auditctl -l  
 sudo aureport --summary  
 sudo ausearch -m USER_LOGIN -ts today  
+  
+### Linux — hardening and configuration review  
+  
+sudo ufw status verbose  
+sudo nft list ruleset  
+sudo iptables -S  
+sudo firewall-cmd --list-all  
+getenforce  
+sestatus  
+sudo aa-status  
+sudo sshd -t  
+sudo sshd -T  
+sysctl net.ipv4.ip_forward  
+findmnt  
+lsmod  
+apt list --upgradable  
+dnf check-update  
+
 ```
