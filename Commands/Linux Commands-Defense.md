@@ -1,5 +1,4 @@
-
-### Endpoint inventory and monitoring  
+## Endpoint inventory and monitoring  
 ```
 uname -a  
 cat /etc/os-release  
@@ -21,7 +20,7 @@ sudo lsof -i -P -n
 sudo ss -tulpn  
 ss -tan  
 ```
-### Identities and permissions  
+## Identities and permissions  
 ```
 whoami  
 id  
@@ -37,7 +36,7 @@ stat sample.bin
 namei -l sample.bin  
 getfacl sample.bin  
 ```
-### Logs and auditing
+## Logs and auditing
 ```
 journalctl -b -p warning  
 journalctl --since today  
@@ -52,7 +51,7 @@ sudo auditctl -l
 sudo aureport --summary  
 sudo ausearch -m USER_LOGIN -ts today  
 ```
-### Hardening and configuration review  
+## Hardening and configuration review  
 ```
 sudo ufw status verbose  
 sudo nft list ruleset  
@@ -69,7 +68,7 @@ lsmod
 apt list --upgradable  
 dnf check-update  
 ```
-### File integrity and metadata  
+## File integrity and metadata  
 ```
 file sample.bin  
 stat sample.bin  
@@ -78,7 +77,7 @@ sha512sum sample.bin
 sha256sum -c checksums.txt  
 b2sum sample.bin  
 ```
-### Binary and file inspection (install tools if missing)  
+## Binary and file inspection (install tools if missing)  
 ```
 xxd -l 128 sample.bin  
 hexdump -C -n 128 sample.bin  
@@ -92,7 +91,7 @@ yara --version
 yara local-rules.yar sample.bin  
 clamscan sample.bin  
 ```
-### Offline packet analysis  
+## Offline packet analysis  
 ```
 tcpdump -D  
 tcpdump -nn -r lab.pcap  
@@ -106,4 +105,8 @@ tshark -r lab.pcap -q -z conv,tcp
 capinfos lab.pcap  
 zeek -r lab.pcap  
 suricata -r lab.pcap -l ./lab-alerts  
+```
+## Script review
+```
+shellcheck ./script.sh
 ```
