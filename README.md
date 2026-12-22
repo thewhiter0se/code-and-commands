@@ -52,3 +52,30 @@ Identification combines Detection and Analysis from the other incident response 
 | Implement the solution | Apply the approved correction or escalate. |
 | Verify functionality | Confirm normal operation and prevent recurrence where possible. |
 | Document findings | Record the cause, actions, results, and lessons learned. |
+
+## 🟢 Software Development Life Cycle (SDLC)
+
+**Planning → Requirements → Design → Implementation → Testing → Deployment → Maintenance**
+
+| Stage | Objective |
+| --- | --- |
+| Planning | Define the problem, scope, and development goals. |
+| Requirements | Identify functional and security requirements. |
+| Design | Establish the architecture, data structures, and interfaces. |
+| Implementation | Write readable, modular, maintainable, secure code. |
+| Testing | Verify correctness with unit, integration, and security tests. |
+| Deployment | Release a validated version of the software. |
+| Maintenance | Monitor, fix defects, patch vulnerabilities, and improve. |
+
+### GitHub Flow — Day-to-Day Development
+
+**Branch → Code → Commit → Pull Request → Review & Test → Merge**
+
+| Stage | Objective |
+| --- | --- |
+| Branch | Isolate a change from the stable codebase. |
+| Code | Implement the change in small, focused steps. |
+| Commit | Record work with meaningful commit messages. |
+| Pull Request | Propose changes for review. |
+| Review & Test | Check readability, correctness, security, and automated test results. |
+| Merge | Integrate approved changes into the main branch. |
