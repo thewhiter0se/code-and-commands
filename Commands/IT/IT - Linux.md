@@ -1,3 +1,70 @@
+## Files, text, and navigation
+```
+pwd
+ls -lah
+cd .
+tree -L 2
+mkdir -p lab
+touch lab/notes.txt
+cp lab/notes.txt lab/copy.txt
+cat lab/notes.txt
+less lab/notes.txt
+head -n 20 lab/notes.txt
+tail -n 20 lab/notes.txt
+wc -l lab/notes.txt
+grep -in 'error' lab/notes.txt
+find ./lab -type f
+sort lab/notes.txt
+sort lab/notes.txt | uniq -c
+cut -d ',' -f 1 lab/notes.txt
+awk '{print $1}' lab/notes.txt
+sed -n '1,20p' lab/notes.txt
+diff -u lab/notes.txt lab/copy.txt
+which python
+command -v python
+type cd
+history
+man grep
+```
+## Archives and file permissions
+```
+tar -czf lab.tar.gz lab/
+tar -tzf lab.tar.gz
+unzip -l lab.zip
+chmod 600 lab/notes.txt
+chmod 644 lab/copy.txt
+umask
+du -sh lab/
+```
+## IP and network troubleshooting
+```
+ip addr
+ip -br addr
+ip link
+ip route
+ip -6 route
+ip neigh
+ss -tuln
+ss -tn
+ping -c 4 127.0.0.1
+ping -6 -c 4 ::1
+tracepath 127.0.0.1
+traceroute 127.0.0.1
+ip route get 127.0.0.1
+resolvectl status
+dig example.com
+nslookup example.com
+hostname -I
+```
+## Linux help
+```
+man ip
+man ss
+man tcpdump
+man openssl
+nmap --help
+curl --help
+```
 ## User accounts and groups
 ```
 whoami                           # Show the current username
